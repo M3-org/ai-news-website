@@ -1,9 +1,9 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-24T17:30:14.485939+00:00",
-  "source_facts": "../../knowledge/the-council/facts/2026-12-24.json",
-  "facts_date": "2026-12-24",
-  "output_dir": "/home/runner/work/ai-news-website/ai-news-website/media/daily/2026-12-24",
+  "generated_at": "2027-01-01T18:40:53.803306+00:00",
+  "source_facts": "../../knowledge/the-council/facts/2027-01-01.json",
+  "facts_date": "2027-01-01",
+  "output_dir": "/home/runner/work/ai-news-website/ai-news-website/media/daily/2027-01-01",
   "models": {
     "image": "google/gemini-3-pro-image-preview",
     "llm": "openai/gpt-4.1"
@@ -16,7 +16,7 @@
     {
       "category": "overall",
       "output_file": "overall.png",
-      "style": "editorial",
+      "style": "cinematic_anime",
       "characters": [
         "eliza"
       ],
@@ -26,7 +26,7 @@
       "full_prompt": null,
       "success": false,
       "error": "402 Client Error: Payment Required for url: https://openrouter.ai/api/v1/chat/completions",
-      "generation_time_seconds": 2.0
+      "generation_time_seconds": 1.75
     }
   ],
   "icon_sheet": null,
@@ -34,7 +34,7 @@
     "total_generations": 1,
     "successful": 0,
     "failed": 1,
-    "total_time_seconds": 2.01
+    "total_time_seconds": 1.78
   },
   "cdn_urls": {}
 }
